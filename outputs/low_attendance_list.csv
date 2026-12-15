@@ -1,0 +1,19 @@
+student_id,name,class,section,attendance_pct,classes_held,classes_attended,percentage,pass_fail
+STU120,Amit Rao,12,B,54.59,185,101,58.50,Pass
+STU045,Amit Choudhary,10,E,57.87,197,114,57.83,Pass
+STU140,Nikhil Kapoor,12,D,59.14,186,110,80.83,Pass
+STU088,Ritika Nair,11,D,60.00,180,108,59.83,Fail
+STU003,Anika Ghosh,10,A,61.96,184,114,48.67,Fail
+STU101,Aanya Agarwal,12,A,62.50,192,120,74.17,Pass
+STU070,Diya Rao,11,B,63.64,187,119,59.67,Pass
+STU130,Rahul Kulkarni,12,C,65.41,185,121,77.50,Pass
+STU046,Anika Choudhary,10,E,65.77,149,98,69.83,Pass
+STU091,Sai Das,11,E,66.49,185,123,59.33,Fail
+STU060,Anika Yadav,11,A,68.28,186,127,65.83,Pass
+STU075,Manish Kapoor,11,C,68.62,188,129,68.67,Pass
+STU020,Diya Banerjee,10,B,69.57,184,128,57.67,Fail
+STU100,Amit Trivedi,11,E,70.81,185,131,75.83,Pass
+STU071,Nisha Ghosh,11,C,70.99,162,115,65.50,Fail
+STU090,Pari Pillai,11,D,72.22,180,130,47.50,Fail
+STU061,Karan Chopra,11,B,72.73,187,136,56.17,Fail
+STU115,Karan Rao,12,B,73.51,185,136,77.00,Pass

@@ -1,0 +1,23 @@
+topper_level,class,section,student_id,name,total_marks,percentage,grade,rank_in_class,tie_flag
+class,10,A,STU001,Arjun Agarwal,561,93.50,A+,1,1
+class,10,A,STU002,Karan Pillai,561,93.50,A+,1,1
+class,11,A,STU051,Priya Iyer,480,80.00,A,1,1
+class,11,A,STU052,Nikhil Sharma,480,80.00,A,1,1
+class,12,D,STU140,Nikhil Kapoor,485,80.83,A,1,0
+section,10,A,STU001,Arjun Agarwal,561,93.50,A+,1,1
+section,10,A,STU002,Karan Pillai,561,93.50,A+,1,1
+section,10,B,STU019,Sanjay Choudhary,434,72.33,B+,10,0
+section,10,C,STU026,Amit Iyer,475,79.17,B+,3,0
+section,10,D,STU037,Navya Reddy,433,72.17,B+,11,0
+section,10,E,STU041,Ritika Pillai,540,90.00,A+,2,0
+section,11,A,STU051,Priya Iyer,480,80.00,A,1,1
+section,11,A,STU052,Nikhil Sharma,480,80.00,A,1,1
+section,11,B,STU062,Sanjay Malhotra,456,76.00,B+,2,0
+section,11,C,STU073,Nikhil Verma,419,69.83,B,13,0
+section,11,D,STU087,Manish Bose,427,71.17,B+,8,0
+section,11,E,STU100,Amit Trivedi,455,75.83,B+,3,0
+section,12,A,STU103,Divya Pillai,477,79.50,B+,2,0
+section,12,B,STU115,Karan Rao,462,77.00,B+,5,0
+section,12,C,STU130,Rahul Kulkarni,465,77.50,B+,3,0
+section,12,D,STU140,Nikhil Kapoor,485,80.83,A,1,0
+section,12,E,STU148,Reyansh Kapoor,438,73.00,B+,10,0
