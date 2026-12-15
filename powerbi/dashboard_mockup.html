@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Student Performance and Attendance Dashboard</title>
+  <style>
+    body { margin: 0; font-family: "Segoe UI", sans-serif; background: #F4F7FB; color: #102A43; }
+    header { background: #0F4C81; color: white; padding: 18px 28px; font-size: 24px; }
+    main { padding: 20px 28px 32px; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card { background: white; border: 1px solid #D5DDE6; border-radius: 8px; padding: 14px 16px; }
+    .card span { display: block; color: #52606D; font-size: 14px; }
+    .card strong { font-size: 28px; }
+    .grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 16px; margin-top: 16px; }
+    section { background: white; border: 1px solid #D5DDE6; border-radius: 8px; padding: 14px 16px; }
+    h2 { margin: 0 0 12px; font-size: 16px; }
+    .bar-row { display: flex; align-items: center; gap: 8px; margin: 6px 0; font-size: 13px; }
+    .bar-row span { width: 28px; }
+    .bar { height: 16px; background: #0F4C81; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid #E4E7EB; }
+    .risk h2 { color: #9C2F2F; }
+    footer { margin-top: 12px; color: #52606D; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>Student Performance and Attendance Dashboard</header>
+  <main>
+    <div class="cards">
+      <div class="card"><span>Students</span><strong>150</strong></div>
+      <div class="card"><span>Pass rate</span><strong>68.67%</strong></div>
+      <div class="card"><span>Average percentage</span><strong>65.30</strong></div>
+      <div class="card"><span>Low attendance</span><strong>18</strong></div>
+    </div>
+    <div class="grid">
+      <section>
+        <h2>Grade distribution</h2>
+        <div class="bar-row"><span>A+</span><div class="bar" style="width:20px"></div><em>3</em></div>
+<div class="bar-row"><span>A</span><div class="bar" style="width:20px"></div><em>3</em></div>
+<div class="bar-row"><span>B+</span><div class="bar" style="width:289px"></div><em>42</em></div>
+<div class="bar-row"><span>B</span><div class="bar" style="width:420px"></div><em>61</em></div>
+<div class="bar-row"><span>C</span><div class="bar" style="width:206px"></div><em>30</em></div>
+<div class="bar-row"><span>D</span><div class="bar" style="width:68px"></div><em>10</em></div>
+<div class="bar-row"><span>F</span><div class="bar" style="width:6px"></div><em>1</em></div>
+      </section>
+      <section>
+        <h2>Class rank 1, ties kept</h2>
+        <table>
+          <tr><th>Class</th><th>Student</th><th>Name</th><th>Total</th><th>%</th><th>Grade</th></tr>
+          <tr><td>10</td><td>STU001</td><td>Arjun Agarwal</td><td>561</td><td>93.50</td><td>A+</td></tr>
+<tr><td>10</td><td>STU002</td><td>Karan Pillai</td><td>561</td><td>93.50</td><td>A+</td></tr>
+<tr><td>11</td><td>STU051</td><td>Priya Iyer</td><td>480</td><td>80.00</td><td>A</td></tr>
+<tr><td>11</td><td>STU052</td><td>Nikhil Sharma</td><td>480</td><td>80.00</td><td>A</td></tr>
+<tr><td>12</td><td>STU140</td><td>Nikhil Kapoor</td><td>485</td><td>80.83</td><td>A</td></tr>
+        </table>
+      </section>
+    </div>
+    <section class="risk" style="margin-top:16px">
+      <h2>Attendance risk — first six students below 75%</h2>
+      <table>
+        <tr><th>Student</th><th>Name</th><th>Class</th><th>Attendance</th><th>Percentage</th><th>Result</th></tr>
+        <tr><td>STU120</td><td>Amit Rao</td><td>12-B</td><td>54.59%</td><td>58.50</td><td>Pass</td></tr>
+<tr><td>STU045</td><td>Amit Choudhary</td><td>10-E</td><td>57.87%</td><td>57.83</td><td>Pass</td></tr>
+<tr><td>STU140</td><td>Nikhil Kapoor</td><td>12-D</td><td>59.14%</td><td>80.83</td><td>Pass</td></tr>
+<tr><td>STU088</td><td>Ritika Nair</td><td>11-D</td><td>60.00%</td><td>59.83</td><td>Fail</td></tr>
+<tr><td>STU003</td><td>Anika Ghosh</td><td>10-A</td><td>61.96%</td><td>48.67</td><td>Fail</td></tr>
+<tr><td>STU101</td><td>Aanya Agarwal</td><td>12-A</td><td>62.50%</td><td>74.17</td><td>Pass</td></tr>
+      </table>
+    </section>
+    <footer>Layout mockup for the Power BI file. Pages: Overview, Toppers and Ranking, Attendance Risk. Slicers: Class, Section, Subject, Grade, Attendance band.</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "name": "Campus Results",
+  "dataColors": [
+    "#0F4C81",
+    "#1F7A4D",
+    "#C47B17",
+    "#9C2F2F",
+    "#3D5A80",
+    "#6B4C7A",
+    "#2A6F7F",
+    "#8C6A3D"
+  ],
+  "foreground": "#102A43",
+  "background": "#F4F7FB",
+  "tableAccent": "#0F4C81",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "solid": {
+              "color": "#FFFFFF"
+            }
+          }
+        ],
+        "title": [
+          {
+            "fontSize": 12,
+            "fontFamily": "Segoe UI",
+            "color": { "solid": { "color": "#102A43" } }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#0F4C81" } },
+            "fontSize": 24
+          }
+        ]
+      }
+    }
+  },
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#102A43"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#52606D"
+    }
+  }
+}
