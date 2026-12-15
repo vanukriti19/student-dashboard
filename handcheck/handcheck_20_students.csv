@@ -1,0 +1,21 @@
+student_id,name,class,section,manual_total,manual_percentage,manual_grade,manual_rank,manual_pass_fail,manual_attendance_pct,manual_low_attendance_flag,pipeline_total,pipeline_percentage,pipeline_grade,pipeline_rank,pipeline_pass_fail,pipeline_attendance_pct,pipeline_low_attendance_flag,sqlite_total,sqlite_percentage,sqlite_grade,sqlite_rank,sqlite_pass_fail,sqlite_attendance_pct,sqlite_low_attendance_flag,match_status
+STU001,Arjun Agarwal,10,A,561,93.50,A+,1,Pass,88.59,0,561,93.50,A+,1,Pass,88.59,0,561,93.50,A+,1,Pass,88.59,0,MATCH
+STU002,Karan Pillai,10,A,561,93.50,A+,1,Pass,92.39,0,561,93.50,A+,1,Pass,92.39,0,561,93.50,A+,1,Pass,92.39,0,MATCH
+STU003,Anika Ghosh,10,A,292,48.67,D,46,Fail,61.96,1,292,48.67,D,46,Fail,61.96,1,292,48.67,D,46,Fail,61.96,1,MATCH
+STU004,Arjun Yadav,10,A,348,58.00,C,40,Fail,83.70,0,348,58.00,C,40,Fail,83.70,0,348,58.00,C,40,Fail,83.70,0,MATCH
+STU011,Kabir Das,10,B,420,70.00,B+,17,Pass,84.78,0,420,70.00,B+,17,Pass,84.78,0,420,70.00,B+,17,Pass,84.78,0,MATCH
+STU012,Krishna Shetty,10,B,420,70.00,B+,17,Pass,79.89,0,420,70.00,B+,17,Pass,79.89,0,420,70.00,B+,17,Pass,79.89,0,MATCH
+STU015,Rohan Pillai,10,B,356,59.33,C,37,Pass,95.65,0,356,59.33,C,37,Pass,95.65,0,356,59.33,C,37,Pass,95.65,0,MATCH
+STU020,Diya Banerjee,10,B,346,57.67,C,42,Fail,69.57,1,346,57.67,C,42,Fail,69.57,1,346,57.67,C,42,Fail,69.57,1,MATCH
+STU025,Meera Agarwal,10,C,349,58.17,C,39,Fail,80.85,0,349,58.17,C,39,Fail,80.85,0,349,58.17,C,39,Fail,80.85,0,MATCH
+STU030,Lakshmi Yadav,10,C,290,48.33,D,47,Fail,82.98,0,290,48.33,D,47,Fail,82.98,0,290,48.33,D,47,Fail,82.98,0,MATCH
+STU040,Neha Yadav,10,D,402,67.00,B,24,Pass,76.24,0,402,67.00,B,24,Pass,76.24,0,402,67.00,B,24,Pass,76.24,0,MATCH
+STU041,Ritika Pillai,10,E,540,90.00,A+,2,Pass,89.34,0,540,90.00,A+,2,Pass,89.34,0,540,90.00,A+,2,Pass,89.34,0,MATCH
+STU053,Divya Agarwal,11,A,333,55.50,C,40,Fail,96.77,0,333,55.50,C,40,Fail,96.77,0,333,55.50,C,40,Fail,96.77,0,MATCH
+STU060,Anika Yadav,11,A,395,65.83,B,20,Pass,68.28,1,395,65.83,B,20,Pass,68.28,1,395,65.83,B,20,Pass,68.28,1,MATCH
+STU080,Aadhya Rao,11,C,300,50.00,C,43,Pass,98.40,0,300,50.00,C,43,Pass,98.40,0,300,50.00,C,43,Pass,98.40,0,MATCH
+STU100,Amit Trivedi,11,E,455,75.83,B+,3,Pass,70.81,1,455,75.83,B+,3,Pass,70.81,1,455,75.83,B+,3,Pass,70.81,1,MATCH
+STU110,Nikhil Kulkarni,12,A,327,54.50,C,45,Fail,95.31,0,327,54.50,C,45,Fail,95.31,0,327,54.50,C,45,Fail,95.31,0,MATCH
+STU125,Meera Reddy,12,C,452,75.33,B+,6,Pass,75.14,0,452,75.33,B+,6,Pass,75.14,0,452,75.33,B+,6,Pass,75.14,0,MATCH
+STU135,Aditya Patel,12,D,394,65.67,B,30,Pass,77.42,0,394,65.67,B,30,Pass,77.42,0,394,65.67,B,30,Pass,77.42,0,MATCH
+STU149,Shaurya Mukherjee,12,E,375,62.50,B,37,Pass,94.09,0,375,62.50,B,37,Pass,94.09,0,375,62.50,B,37,Pass,94.09,0,MATCH
